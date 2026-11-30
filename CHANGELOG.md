@@ -479,3 +479,7 @@
 
 - 同步上游核心到 Xanerix/guoapp `ffc2b6d`（feat(player): 统一桌面播放器双键位与鼠标控制并改名为「控制」分组（#258））。本次仅更新 Go 核心（submodule 指针），tvOS 应用代码无改动。
 
+## 2.69.11
+
+- 同步上游核心到 Xanerix/guoapp `83fd7c7`（fix(player): 禁用 macOS 首次点击穿透并将播放快捷键改为硬件键盘监听（#283））。本次仅更新 Go 核心（submodule 指针），tvOS 应用代码无改动。
+
