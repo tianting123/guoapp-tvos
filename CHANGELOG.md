@@ -483,3 +483,7 @@
 
 - 同步上游核心到 Xanerix/guoapp `83fd7c7`（fix(player): 禁用 macOS 首次点击穿透并将播放快捷键改为硬件键盘监听（#283））。本次仅更新 Go 核心（submodule 指针），tvOS 应用代码无改动。
 
+## 2.69.12
+
+- 同步上游核心到 Xanerix/guoapp `b5f55f9`（fix(player): 修复 Android ExoPlayer 播放视频时自动息屏的问题）。本次仅更新 Go 核心（submodule 指针），tvOS 应用代码无改动。
+
